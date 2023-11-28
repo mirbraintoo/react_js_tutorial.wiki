@@ -219,22 +219,22 @@ To start learning React JS, you need:
 
 ## Extra Tips
 
-# Next Steps and Resources
+### Next Steps and Resources
 
-## Further learning resources
+### Further learning resources
 
 - Online documentation, tutorials, and guides.
 - Courses and certifications for advancing React skills.
 - Recommended books, blogs, and online courses:
   - Curated list of resources for deepening knowledge.
 
-# Useful Libraries and Tools
+### Useful Libraries and Tools
 
 - List of popular React JS libraries.
 - In React JS, lots of useful libraries are available to learn from.
 - Tools for development, debugging, and testing.
 
-# Conclusion
+### Conclusion
 
 - Summarize key takeaways.
 - Encourage contributors to explore further or contribute to the wiki.
