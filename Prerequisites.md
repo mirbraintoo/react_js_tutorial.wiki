@@ -1,5 +1,3 @@
-###  Prerequisites
-
 * Knowledge of JavaScript (ES6+) 
 * * React is a java script library so it is required for learning react js.
 
